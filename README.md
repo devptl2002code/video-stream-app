@@ -18,3 +18,14 @@ REST API to save video file:
 saved data in MySQL Workbench:
 ![saved video data in workbench](https://github.com/user-attachments/assets/19d4f535-ab59-4ffe-a7ca-83644aa0bc4f)
 
+
+
+
+
+
+# front-end 
+- react 
+- tailwindcss
+- flowbite
+- axios (for backend)
+- react-tostify
